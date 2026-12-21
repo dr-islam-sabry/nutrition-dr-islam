@@ -6,7 +6,7 @@
 <h3 align="center">Nutrition — Dr. Islam Sabry</h3>
 
 <p align="center">
-  <a href="https://github.com/dr-islam-sabry/nutrition-dr-islam/releases/latest/download/NutritionDrIslam-v39.apk"><b>⬇️ تحميل التطبيق (APK)</b></a>
+  <a href="https://github.com/dr-islam-sabry/nutrition-dr-islam/releases/latest/download/nutrition-dr-islam.apk"><b>⬇️ تحميل التطبيق (APK)</b></a>
   &nbsp;·&nbsp;
   <a href="https://nutrition-dr-islam.pages.dev">النسخة اللي بتشتغل من المتصفح</a>
 </p>
