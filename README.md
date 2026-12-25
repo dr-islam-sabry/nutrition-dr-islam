@@ -24,20 +24,20 @@ A therapeutic-nutrition planning tool for doctors and nutrition specialists: a f
 1. افتح رابط التحميل من فوق **من الموبايل** (مش من الكمبيوتر).
 2. لو الموبايل سأل «التثبيت من مصادر غير معروفة»، اسمح للمتصفح بالتثبيت.
 3. اضغط على الملف بعد ما ينزل ← **تثبيت**.
-4. النسخة 40 متوقّعة بمفتاح جديد، فامسح التطبيق القديم مرة واحدة قبل التثبيت — بياناتك وبرامجك وعملاؤك محفوظين على السيرفر زي ما هم.
+4. النسخ من ٤٠ وطالع بنفس مفتاح التوقيع، فالتحديث بيتثبّت فوق القديم عادي. اللي لسه على النسخة ٣٩ بس هو اللي يمسح التطبيق مرة واحدة قبل التثبيت — بياناتك وبرامجك وعملاؤك محفوظين على السيرفر زي ما هم.
 
-Open the download link **on your phone**, allow your browser to install apps from unknown sources when Android asks, then tap the downloaded file and press **Install**. Version 40 is signed with a new key, so uninstall the old app once and install this build; your data and programs stay on the server.
+Open the download link **on your phone**, allow your browser to install apps from unknown sources when Android asks, then tap the downloaded file and press **Install**. Versions 40 and later share the same signing key, so updates install over the previous build. Only users still on version 39 need to uninstall the old app once; your data and programs stay on the server.
 
 ## بيانات الملف / File details
 
 | | |
 |---|---|
-| الإصدار / Version | v40 (web v41) |
-| الحجم / Size | 5,515,872 bytes (5.26 MB) |
-| MD5 | `b744f9c241145caad4ccb9f6c0043b94` |
-| SHA-256 | `d94f3e2ccf26c53fb9791224042592df4ded9fd1f07fe9573dd68e4ca097ddfb` |
+| الإصدار / Version | v41 (web 41) |
+| الحجم / Size | 5,515,730 bytes (5.26 MB) |
+| MD5 | `ad9f7a8f44348bd740390a147ad7be5e` |
+| SHA-256 | `91dff97629c6a482b4479fb4363c6a502a156af43d5bfb0403f614048cee3f18` |
 | التوقيع / Signing cert (SHA-256) | `80:24:16:B6:2C:7C:C4:EE:54:40:C8:7D:05:2D:AE:FC:6B:1E:C0:FA:62:07:2D:09:22:3C:66:3B:F2:BD:B5:A5` |
-| تاريخ البناء / Built | 2026-12-23 |
+| تاريخ البناء / Built | 2026-12-25 |
 
 ## ملاحظات
 
