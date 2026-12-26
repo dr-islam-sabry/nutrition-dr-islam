@@ -32,12 +32,12 @@ Open the download link **on your phone**, allow your browser to install apps fro
 
 | | |
 |---|---|
-| الإصدار / Version | v41 (web 41) |
-| الحجم / Size | 5,515,730 bytes (5.26 MB) |
-| MD5 | `ad9f7a8f44348bd740390a147ad7be5e` |
-| SHA-256 | `91dff97629c6a482b4479fb4363c6a502a156af43d5bfb0403f614048cee3f18` |
+| الإصدار / Version | v42 (web 42) |
+| الحجم / Size | 5,523,992 bytes (5.27 MB) |
+| MD5 | `e87665990878fc4fed87fb43a0515e66` |
+| SHA-256 | `ac8f253c6d8cb682c153e98e95422001a3f210b324b99f6fac4a7eda26fd8472` |
 | التوقيع / Signing cert (SHA-256) | `80:24:16:B6:2C:7C:C4:EE:54:40:C8:7D:05:2D:AE:FC:6B:1E:C0:FA:62:07:2D:09:22:3C:66:3B:F2:BD:B5:A5` |
-| تاريخ البناء / Built | 2026-12-25 |
+| تاريخ البناء / Built | 2026-12-26 |
 
 ## ملاحظات
 
